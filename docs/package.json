@@ -9,7 +9,7 @@
     "export": "next build"
   },
   "dependencies": {
-    "next": "^15.1.6",
+    "next": "^15.5.31",
     "nextra": "^4.0.0",
     "nextra-theme-docs": "^4.0.0",
     "react": "^19.0.0",
@@ -20,5 +20,11 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "typescript": "^5.9.3"
+  },
+  "pnpm": {
+    "overrides": {
+      "hast-util-from-html>parse5": "^8.1.1",
+      "hast-util-raw>parse5": "^8.1.1"
+    }
   }
 }
