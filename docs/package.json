@@ -9,9 +9,9 @@
     "export": "next build"
   },
   "dependencies": {
-    "next": "^15.1.6",
-    "nextra": "^4.0.0",
-    "nextra-theme-docs": "^4.0.0",
+    "next": "^16.5.2",
+    "nextra": "^4.6.1",
+    "nextra-theme-docs": "^4.6.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
@@ -20,5 +20,17 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "typescript": "^5.9.3"
+  },
+  "pnpm": {
+    "overrides": {
+      "cross-spawn": "^7.1.1",
+      "hast-util-from-html>parse5": "^8.1.1",
+      "hast-util-raw>parse5": "^8.1.1",
+      "katex": "^0.18.2",
+      "lodash-es": "^4.18.1",
+      "minimatch": "^11.0.8",
+      "postcss": "^8.5.23",
+      "zod": "~4.1.13"
+    }
   }
 }
